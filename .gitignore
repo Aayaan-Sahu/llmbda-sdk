@@ -1,0 +1,5 @@
+tests/
+.DS_Store
+.pytest_cache/
+
+smoke_test_inference.py
