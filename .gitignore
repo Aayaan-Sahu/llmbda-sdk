@@ -1,5 +1,6 @@
 tests/
 .DS_Store
 .pytest_cache/
+__pycache__
 
 smoke_test_inference.py
